@@ -1,0 +1,10 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="practiceTestNG.BatchLeadTest2"/>
+      <class name="practiceTestNG.BatchContactTest"/>
+      <class name="practiceTestNG.BatchOrgTest3"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

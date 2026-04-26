@@ -1,0 +1,5 @@
+<suite parallel="tests" name="Suite">
+<Test parallel="Tests" name="Test2">
+
+</Test>
+</suite>

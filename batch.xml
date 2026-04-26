@@ -1,0 +1,12 @@
+
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="TypeOfExecution.ContactTest"/>
+      <class name="TypeOfExecution.OrgTestT"/>
+      <class name="TypeOfExecution.OppTest"/>
+      <class name="TypeOfExecution.LeadsTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

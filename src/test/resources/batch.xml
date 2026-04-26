@@ -1,0 +1,11 @@
+ <suite name="Suit">
+ <test name="Test">
+ <classes>
+ <class  name= "type of execution .oppTest"/>
+  <class name="type of execution .contactTest "/>
+  <class name= "type of execution .orgTest"/>
+  <class name= "type of execution.LeadTest"/>
+ </classes>
+ </test>
+ </suite>
+ 

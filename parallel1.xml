@@ -1,0 +1,35 @@
+
+
+<suite  thread-count="1" parallel="tests" name="Suite">
+
+  <test thread-count="1" parallel="tests" name="TestThread1">
+  
+    <classes>
+    
+      <class name="practiceTestNG.BatchLeadTest2"/>
+     
+    </classes>
+    
+    </test>
+    
+    <test thread-count="1" parallel="tests" name="TestThread2">
+    
+    <classes>
+    
+     <class name="practiceTestNG.BatchContactTest"/>
+     
+    </classes>
+    
+     </test>
+    <test thread-count="1" parallel="tests" name="TestThread3">
+    
+    <classes>
+    
+    <class name="practiceTestNG.BatchOrgTest3"/>
+    
+    </classes>
+    
+  </test> <!-- Test -->
+  
+ 
+</suite> <!-- Suite -->
